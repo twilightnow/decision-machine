@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060303;
+  --foreground: #ffb8a8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-serif: 'Noto Serif SC Variable', 'Songti SC', Georgia, serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+/* Language-specific font stacks */
+:root[data-lang="zh"] {
+  --font-serif: 'Noto Serif SC Variable', 'Songti SC', 'STSong', serif;
+  --font-sans: var(--font-geist-sans), 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+}
+:root[data-lang="ja"] {
+  --font-serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif;
+  --font-sans: var(--font-geist-sans), 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif;
+}
+:root[data-lang="en"] {
+  --font-serif: Georgia, serif;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Avoid Chromium inline accent-color hydration mismatch */
+.accent-checkbox {
+  accent-color: var(--accent-checkbox-color, currentColor);
+}
+
+/* 決策機 002：红色机体配色 */
+.dm-machine {
+  color-scheme: dark;
+  --dm-bg: #060303;
+  --dm-ink: #ffb8a8;
+  --dm-hi: #ff2a1a;
+  --dm-dim: #8f3a2e;
+  --dm-line: #ff2a1a55;
+  --dm-grid: #ff2a1a14;
+  --dm-grid-hot: #ff2a1a2e;
+  --dm-ok: #3ee06a;
+  --dm-warn: #ffb000;
+  --dm-warn-hi: #ffc840;
+  --dm-ng: #f5f0e8;
+  --dm-ng-ink: #d0101a;
+  --dm-trial: #2ec4ff;
+  --dm-hold: #a3abb5;
+  --dm-org: #ff8a00;
+  --dm-panel: #0e0605;
+  --dm-pop: #0e0504;
+  --dm-deep: #160706;
+  --dm-sel: #2a0806;
+  --dm-warn-deep: #1a1004;
+  --dm-txt: #ffe3da;
+  --dm-black: #000000;
+  --dm-shade: #000000cc;
+  --dm-off: #3a1612;
+  --dm-abort: #5a2a20;
+  --dm-fill-idle: #0d0504;
+  --dm-fill-skip: #080503;
+  --dm-ink-skip: #4a1c16;
+  --dm-stroke-skip: #2a100c;
+  --dm-hz-busy: #1a0402;
+  --dm-hz-hold: #120c00;
+  --dm-vignette: #ff2a0048;
+  --dm-vignette-alarm: #ff1a00aa;
+  --dm-modal: #060202cc;
+}
