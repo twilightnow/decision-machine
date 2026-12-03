@@ -97,7 +97,7 @@ export async function POST(request: NextRequest) {
     if (!body) throw new AppError("Invalid request body");
     const input = parseBody(body);
 
-    // 決策機每次审议要调用 5–7 次模型，只接受用户自带密钥（BYOK），不走 Free AI 配额。
+    // 決策機每次审议要调用 5–7 次模型，只接受用户自带密钥（BYOK）。
     if (!input.apiKey) {
       return NextResponse.json({ error: "API key required" }, { status: 402 });
     }

@@ -4,7 +4,7 @@ import type { ModelChoice, ModelTier, RoleId, Size } from "./types.ts";
 export const MODEL_CHOICES: readonly ModelChoice[] = ["auto", "quick", "default", "complex", "key"];
 
 /**
- * 方案的三档（快速 / 标准 / 强力）映射到本站 aiModels 中各服务商已登记的模型。
+ * 方案的三档（快速 / 标准 / 强力）映射到 aiModels 中各服务商已登记的模型。
  * 服务商只有两档时，强力档与标准档取同一档里推理更强的一个。
  */
 export const TIER_MODELS: Record<AiProvider, Record<ModelTier, string>> = {

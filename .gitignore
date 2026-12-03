@@ -16,6 +16,9 @@
 # Misc
 .DS_Store
 *.pem
+*.key
+*.p12
+*.pfx
 
 # Debug logs
 npm-debug.log*
@@ -30,3 +33,15 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# AI tools
+.claude/
+CLAUDE.md
+AGENTS.md
